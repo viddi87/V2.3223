@@ -114,6 +114,9 @@
       "appearance": {
         "toolhead_style": 4
       },
+      "bed_occupancy": {
+        "last_occupied": "{\"filename\":\"Merged_0.4n_0.2mm_ASA_V2_300_1h8m.gcode\",\"job_id\":\"000292\",\"object_height\":60.0,\"start_time\":1785597927.6279268}"
+      },
       "default_macros": {
         "cooldown": "SET_HEATER_TEMPERATURE HEATER=extruder TARGET=0\nSET_HEATER_TEMPERATURE HEATER=heater_bed TARGET=0",
         "load_filament": {
@@ -140,21 +143,7 @@
         "hotend": "heater_fan hotend_fan",
         "part": "fan"
       },
-      "filament": {
-        "legacy_external_spool": {
-          "assigned": true,
-          "bed_temp": 100,
-          "brand": "Polyalkemi",
-          "color_rgb": 0,
-          "material": "ASA",
-          "nozzle_temp_max": 0,
-          "nozzle_temp_min": 0,
-          "remaining_weight_g": 202.0042266845703,
-          "spool_name": "Polyalkemi ASA - ASA Basic Black",
-          "spoolman_id": 6,
-          "total_weight_g": 1000.0
-        }
-      },
+      "filament": {},
       "filament_sensors": {},
       "hardware": {
         "expected": [
@@ -189,7 +178,7 @@
             "temperature_sensor nhk",
             "temperature_sensor chamber"
           ],
-          "timestamp": "2026-08-01T17:53:26Z"
+          "timestamp": "2026-12-06T17:40:09Z"
         },
         "optional": []
       },
