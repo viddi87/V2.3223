@@ -9,6 +9,12 @@
     "dim_sec": 0,
     "drm_device": "",
     "gcode_render_mode": 0,
+    "glass_probe": {
+      "board": "drm/4c/100bm/800x480/32bpp",
+      "frame_ms": 8.531003,
+      "passed": false,
+      "version": "1.1.2 (c778a89)"
+    },
     "gpu_3d_blocked": false,
     "gpu_blur_blocked": false,
     "sleep_sec": 1800,
